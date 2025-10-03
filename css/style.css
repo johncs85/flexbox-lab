@@ -54,6 +54,10 @@ input {
 main {
     background-color: white;
     padding: 32px 72px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
 }
 
 nav button {
@@ -74,6 +78,8 @@ nav button {
 
 .card-footer {
     font-size: 14px;
+    display: flex;
+    justify-content: space-between;
 }
 
 .card-footer * {
@@ -128,7 +134,7 @@ nav button {
     justify-items: center;
 }
 
-#hero > input {
+#hero>input {
     margin: 0 auto;
 }
 
@@ -137,6 +143,7 @@ nav button {
     align-items: center;
     margin: 0 auto;
 }
-#trending > * {
+
+#trending>* {
     margin-left: 10px;
 }

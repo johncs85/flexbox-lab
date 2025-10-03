@@ -13,6 +13,7 @@ nav {
   padding: 8px 16px;
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 
 p {
@@ -100,5 +101,17 @@ nav button {
 
 /* additional styling */
 #destinations {
+display: flex;
 
+}
+#destinations > p {
+    margin-right: 20px;
+}
+
+#actions {
+    display: flex;
+    align-items: center;
+}
+#actions > p {
+    margin-right: 20px;
 }
